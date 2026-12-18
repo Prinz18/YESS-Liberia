@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://youth-establishing-a-safe-society.web.app/sitemap.xml
